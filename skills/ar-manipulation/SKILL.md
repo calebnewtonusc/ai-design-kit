@@ -17,7 +17,22 @@ Before anything, read the code and say which it is, since the fix differs:
 - **Unity AR Foundation**
 - **Web** (WebXR, three.js, 8th Wall, model-viewer)
 
-Then find the code that handles placement and drag. Quote the lines to the user.
+Also check which kind of room it is, because many "AR" room apps aren't live AR at all:
+
+- **Live AR:** objects float in the camera feed, placed on detected planes.
+- **Scanned room model:** the app scans with RoomPlan (`RoomCaptureView`, `CapturedRoom`) or a LiDAR mesh, then shows a 3D dollhouse of the room with the camera off. Here the walls and floor are known exactly: `CapturedRoom.walls` each have a `transform` and `dimensions`, so every wall's plane (point plus normal) and its edges are right there. Use those as the surfaces in section 2, and clamp wall items inside the wall's width and height. Plane detection problems in section 2 don't apply.
+- **Template room:** a premade floor plan with no scan. Same as a scanned model.
+
+Then find the code that handles placement, drag and the camera. Quote the lines to the user.
+
+## 0.5 The camera, for a room model
+
+In a dollhouse view, half of "moving things is hard" is the camera. A view that starts on a wall corner, or fills the screen with a bare gray wall, leaves nothing to grab.
+
+- Open framed on the whole room from a high corner (about 35 to 50 degrees down), with every placed item in view. Give one tap to switch between that and straight top-down, which is the easiest view for arranging furniture.
+- One finger on an object moves it. One finger on empty space orbits. Two fingers pinch to zoom and drag to pan. Not a joystick: a joystick is a game control and makes people steer the camera instead of the furniture.
+- When an item is selected, cut away or fade the walls between the camera and that item, so it never hides behind a wall.
+- Arrow buttons that nudge an item are fine as a fine-tune, never as the main way to move it.
 
 ## 1. The interaction model
 
