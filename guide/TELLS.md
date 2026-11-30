@@ -1,6 +1,6 @@
 # Tells
 
-unslop's `references/signs.md` covers the surface tells: purple gradients, glows, emoji icons, shouty copy, uneven spacing. Read it first. This file is what's left after a screen passes that list and still looks generated, which is where most "clean" AI apps end up.
+unslop's list (`.claude/skills/unslop/references/signs.md` once installed) covers the surface tells: purple gradients, glows, emoji icons, shouty copy, uneven spacing. Read it first. This file is what's left after a screen passes that list and still looks generated, which is where most "clean" AI apps end up.
 
 ## The tasteful median
 

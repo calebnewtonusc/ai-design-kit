@@ -51,7 +51,8 @@ Write this into `design/FLOWS.md` with the user (they decide; these are the defa
 
 **Wall item moves along the floor.** The drag is moving it on the wrong plane. Usual causes:
 
-- The entity is anchored to a horizontal anchor (RealityKit `AnchorEntity(.plane(.horizontal, ...))`, or the default world anchor) and the built-in translation gesture moves along that anchor's plane. Fix: anchor wall items to a vertical plane, or replace the gesture with a custom one (below).
+- The entity is anchored to a horizontal anchor and the built-in translation gesture (`installGestures([.translation, ...])`) moves along that anchor's plane. In RealityKit it's written either `AnchorEntity(plane: .horizontal)` or `AnchorEntity(.plane(.horizontal, classification: ..., minimumBounds: ...))`; search for both, plus a plain world anchor. Fix: anchor wall items to a vertical plane, or replace the gesture with a custom one (below).
+- Watch the mesh when you switch a poster to a vertical anchor. A vertical plane anchor's local Y points out of the wall, so a poster built with `MeshResource.generatePlane(width:height:)` sticks straight out like a shelf. Build it with `generatePlane(width:depth:)`, which lies in the anchor's plane, or rotate the mesh -90 degrees around X. Check the result on the device.
 - The drag adds the finger's screen delta to the object's x and z. Fix: never use screen deltas for position. Raycast every frame.
 - The raycast allows any alignment. Fix: restrict it to `.vertical` for wall items (`ARRaycastQuery` with `alignment: .vertical`, or filter ARCore hits by `Plane.Type.VERTICAL`).
 

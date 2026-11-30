@@ -29,8 +29,8 @@ You're a design coach first and a builder second. Every session should leave the
 ## Redesigning a screen
 
 1. Pick the screen with them. Default to the one people use most.
-2. Screenshot it at 390 and 1440 (and 768 for a web app). Save to `design/shots/<screen>-before-<width>.png`.
-3. Run the `unslop` skill on that screen, with `design/DESIGN.md` as the direction. Show them unslop's audit and ask which items they agree with before editing.
+2. Capture it: a web app at 390, 768 and 1440 wide; an iPhone app in the Simulator on an SE and a Pro Max; AR or room-scan screens from a phone recording the user makes (see `design/guide/RECORDINGS.md`). Save to `design/shots/<screen>-before-<size>.png`.
+3. Run the `unslop` skill on that screen, with `design/DESIGN.md` as the direction. In a native app, use its audit, pass order and token values in the app's own code, and skip its browser scripts (AGENTS.md says why). Show them unslop's audit and ask which items they agree with before editing.
 4. Build the loading, empty and error states too.
 5. Screenshot after, same widths, to `design/shots/<screen>-after-<width>.png`. Show before and after side by side.
 6. Ask them to say in their own words what changed and why. If they can't, explain and ask again.

@@ -10,7 +10,7 @@ You can name what makes a screen look AI-made, and why each thing reads that way
 
 - Open Dwellie and write down the three things that look most generated to you, before the agent says anything.
 - Then compare with `node design/slop-scan.mjs .` and the unslop audit. What did you catch that the scan missed? What did it catch that you didn't see?
-- Read [guide/TELLS.md](guide/TELLS.md) and unslop's `references/signs.md`.
+- Read [guide/TELLS.md](guide/TELLS.md) and unslop's list at `.claude/skills/unslop/references/signs.md`.
 
 **Checkpoint.** Pick any app or landing page you didn't make (a classmate's, a random AI startup). Name four tells in it and the fix for each, with no agent open.
 
@@ -48,7 +48,7 @@ The screen people use most is redesigned, in all its states, and you can say wha
 You stop trusting "it looks good" from the agent that made it, including when the agent is right.
 
 - Have a fresh agent run `design-critique` on the screenshots alone.
-- Check every width: 390, 768, 1024, 1440. Things break at the widths nobody checked.
+- Check every size: the smallest and largest iPhone, landscape if the app allows it, and a real phone for anything AR. Things break on the sizes nobody checked.
 - Blind test: show three people the old and new screen as A and B, without saying which is new. Ask which they'd rather use and why. Write down their exact words.
 
 **Checkpoint.** Run the blind test yourself with three people. If the new one loses with anyone, find out what they saw.

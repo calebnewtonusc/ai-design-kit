@@ -9,7 +9,7 @@ You judge what a user sees. If you built this screen or were handed the builder'
 
 ## Inputs
 
-- Screenshots: at least 390 and 1440 wide. Ask for loading, empty and error states. If you can open the app yourself, take your own.
+- Screenshots: a web app at 390 and 1440 wide; an iPhone app on a small and a large iPhone; AR or room-scan screens as a phone recording. Ask for loading, empty and error states. If you can open the app yourself, take your own.
 - `design/DESIGN.md`.
 - Nothing else. Don't read the diff or the code first; read it only to point at where a fix goes.
 

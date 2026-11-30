@@ -16,7 +16,9 @@ It's written as you on purpose. A good agent is suspicious of instructions that 
 
 - Claude asks permission to run `git clone` and to create files. Allow them. It adds a `design/` folder, a few skills under `.claude/skills/` and `.agents/skills/` (including [unslop](https://github.com/heydamir/unslop), the skill that does the actual fix pass), and a short section in `AGENTS.md` and `CLAUDE.md`. It doesn't touch your screens.
 - If your Mac has never run developer tools, a box may ask to install Apple's Command Line Developer Tools. Click Install, wait a few minutes, and tell Claude to keep going.
-- If Claude wants to work on a branch, say yes. Then nothing lands on main until you merge it in GitHub Desktop.
+- If Claude offers to use a branch called `design-kit`, say yes. When it's done, open GitHub Desktop: the new files show up as changes on that branch. Commit them there, then merge into main when you're happy. Until you commit, they're just files on your Mac.
+- Claude may ask to delete a temp folder at the end. That's its own download of the kit, not your app. Allow or skip, either is fine.
+- When setup finishes, start a new chat in the Dwellie folder. The kit's rules load when a chat starts.
 
 ## 4. Codex and Dot
 

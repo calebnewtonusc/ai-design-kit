@@ -4,7 +4,7 @@ More agents make slop faster unless they share decisions and someone independent
 
 ## 0. Questions come back to you, not to another model
 
-If ChatGPT writes prompts for Dot and Dot drives Claude, every layer is a chance for a model to fill a gap with a guess. The worst version: Claude asks "should posters stay level or tilt?", and the model above it answers, because it's trying to be helpful. That answer is an assumption, and now it's baked in.
+If ChatGPT writes prompts for Dot and Dot drives Claude, every layer is a chance for a model to fill a gap with a guess. The worst version: Claude asks "should posters stay level or tilt?", and the model above it answers, because it's trying to be helpful. That answer is an assumption, and every agent after it builds on it.
 
 So: tell every layer, in its instructions, "When a question is for the product owner, stop and show it to Renae word for word. Never answer it yourself." Answer the question rounds yourself, by voice dictation if typing is slow. Your answers go into `design/FLOWS.md` and `design/DESIGN.md`, and every agent reads those, so you answer each question once.
 
@@ -28,7 +28,7 @@ The agent that built a screen thinks it's good, because it remembers what it mea
 
 Give the critic:
 
-- Screenshots at 390 and 1440, plus the loading, empty and error states.
+- Screenshots on a small and a large iPhone (or 390 and 1440 for a web app), phone recordings for AR, plus the loading, empty and error states.
 - `design/DESIGN.md`.
 - The `design-critique` skill.
 

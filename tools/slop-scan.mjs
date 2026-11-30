@@ -29,7 +29,6 @@ const SKIP = new Set([
   "Pods",
   "DerivedData",
   ".expo",
-  "design",
   ".claude",
   ".agents",
 ]);
@@ -71,13 +70,17 @@ const TELLS = [
     /\b(seamless|effortless|supercharge|unlock|revolutioni[sz]e|game.changing)\b/i,
   ],
   ["placeholder data", /John Doe|Jane Doe|Lorem ipsum|123 Main St|\+1 ?555/i],
-  ["bold-heavy heading", /font-(extrabold|black)\b|font-weight:\s*(800|900)/],
+  [
+    "bold-heavy heading",
+    /font-(extrabold|black)\b|font-weight:\s*(800|900)|weight:\s*\.(black|heavy)|\.fontWeight\(\.(black|heavy)\)|\.(black|heavy)\(\)/,
+  ],
 ];
 
 const hits = new Map(TELLS.map(([name]) => [name, []]));
 function walk(dir) {
   for (const name of readdirSync(dir)) {
     if (SKIP.has(name)) continue;
+    if (name === "design" && dir === root) continue; // the kit's own folder, not app code in src/design
     const p = join(dir, name);
     const st = statSync(p);
     if (st.isDirectory()) walk(p);

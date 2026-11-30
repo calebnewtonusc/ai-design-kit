@@ -41,7 +41,15 @@ Screens done: none yet
 ## Log
 ```
 
-If the user already has the unslop plugin installed (`/unslop` shows up as `unslop:unslop`), skip copying unslop into `.claude/skills/` so the two don't fight.
+Also create `design/FLOWS.md` with exactly:
+
+```
+# Flows
+
+Not decided yet. Run the flow-overhaul skill with the owner before building any flow. Agents: don't fill this in yourselves.
+```
+
+If `ls ~/.claude/plugins` shows an `unslop` folder, the user already has the unslop plugin. Skip copying unslop into `.claude/skills/` so the two don't fight.
 
 ## 3. Wire the instructions
 
@@ -59,8 +67,8 @@ List every file you created or changed, in one short list. Show the diff of `AGE
 node design/slop-scan.mjs .
 ```
 
-Don't explain the results yet. Tell them the total count and say: "Before I explain these, open your app and tell me the three things that look most generated to you. Then say /design-session." The order matters: they look first, then you show them what the scan found. That's Level 1 of the path.
+Don't explain the results yet. Tell them the total count and say: "Before I explain these, open your app and tell me the three things that look most generated to you. Then start a new chat in this folder and say /design-session." A new chat matters: `CLAUDE.md` and the skills load when a session starts, so this one doesn't have them yet. The order matters too: they look first, then the scan results come in. That's Level 1 of the path.
 
 ## 6. Clean up
 
-Delete `$TMPDIR/ai-design-kit` and `$TMPDIR/unslop`.
+Optional. Delete `$TMPDIR/ai-design-kit` and `$TMPDIR/unslop`. If a permission prompt for the delete would worry the user, skip it: the temp folder clears itself.
