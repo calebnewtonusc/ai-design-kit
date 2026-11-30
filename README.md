@@ -8,7 +8,7 @@ Renae, this is what we used to make SoundCheck look like SoundCheck and not like
 
 ## For Dwellie right now
 
-From what you told Caleb: object manipulation is hard (a poster drags along the floor instead of the wall), there are too many small issues to list, and Codex audits from every angle just make more slop. Two skills are aimed straight at that:
+[DWELLIE.md](DWELLIE.md) is our read of your two videos. Your first session starts from it. From what you told Caleb: object manipulation is hard (a poster drags along the floor instead of the wall), there are too many small issues to list, and Codex audits from every angle just make more slop. Two skills are aimed straight at that:
 
 - **`flow-overhaul`** stops the patching. It walks Justin's and Ashley's flows end to end, then asks **you** rounds of questions until it can write each flow without guessing, and only then rebuilds, one flow at a time. Go to the AI for questions, not answers.
 - **`ar-manipulation`** treats the plane problem as the engineering bug it is: every object gets a surface type, drag re-casts onto that surface every frame, gestures instead of mode buttons, and the math gets unit tests so agents can check it without a phone.

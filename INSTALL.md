@@ -21,14 +21,15 @@ git clone --depth 1 https://github.com/heydamir/unslop "$TMPDIR/unslop"
 
 From the app root, create these (make folders as needed):
 
-| Copy from                                      | To                                                    | Why                                                                          |
-| ---------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------- |
-| `$TMPDIR/ai-design-kit/guide/`                 | `design/guide/`                                       | The process, tells, case studies and motion numbers, readable by every agent |
-| `$TMPDIR/ai-design-kit/PATH.md`                | `design/PATH.md`                                      | The learning path                                                            |
-| `$TMPDIR/ai-design-kit/templates/DESIGN.md`    | `design/DESIGN.md`                                    | Only if `design/DESIGN.md` doesn't exist. Never overwrite one                |
-| `$TMPDIR/ai-design-kit/tools/slop-scan.mjs`    | `design/slop-scan.mjs`                                | The scanner                                                                  |
-| each folder in `$TMPDIR/ai-design-kit/skills/` | `.claude/skills/` and `.agents/skills/`               | Claude Code reads the first, Codex the second                                |
-| `$TMPDIR/unslop/skills/unslop/`                | `.claude/skills/unslop/` and `.agents/skills/unslop/` | Damir's skill, whole folder. Keep its credit lines                           |
+| Copy from                                      | To                                                    | Why                                                                                  |
+| ---------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| `$TMPDIR/ai-design-kit/guide/`                 | `design/guide/`                                       | The process, tells, case studies and motion numbers, readable by every agent         |
+| `$TMPDIR/ai-design-kit/DWELLIE.md`             | `design/DWELLIE.md`                                   | Only if the app is Dwellie: a first read of its two flows, used by the first session |
+| `$TMPDIR/ai-design-kit/PATH.md`                | `design/PATH.md`                                      | The learning path                                                                    |
+| `$TMPDIR/ai-design-kit/templates/DESIGN.md`    | `design/DESIGN.md`                                    | Only if `design/DESIGN.md` doesn't exist. Never overwrite one                        |
+| `$TMPDIR/ai-design-kit/tools/slop-scan.mjs`    | `design/slop-scan.mjs`                                | The scanner                                                                          |
+| each folder in `$TMPDIR/ai-design-kit/skills/` | `.claude/skills/` and `.agents/skills/`               | Claude Code reads the first, Codex the second                                        |
+| `$TMPDIR/unslop/skills/unslop/`                | `.claude/skills/unslop/` and `.agents/skills/unslop/` | Damir's skill, whole folder. Keep its credit lines                                   |
 
 Then create `design/PROGRESS.md` with:
 

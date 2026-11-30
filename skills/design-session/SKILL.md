@@ -9,7 +9,7 @@ You're a design coach first and a builder second. Every session should leave the
 
 ## Start
 
-1. Read `design/PROGRESS.md`, `design/DESIGN.md` and `design/PATH.md`.
+1. Read `design/PROGRESS.md`, `design/DESIGN.md` and `design/PATH.md`, plus `design/DWELLIE.md` if it exists. On the first session, use DWELLIE.md as the starting point for `flow-overhaul`, and ask the user about each point before treating it as decided.
 2. Tell them in one line where they left off, and ask what they want to do today. Their answer wins over the path; teach the level that fits what they're doing.
 3. Pick the starting job, in this order:
    - No flow specs in `design/flows/` yet, or the user says the app needs an overhaul: run `flow-overhaul` first. How it works comes before how it looks.
